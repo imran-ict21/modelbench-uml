@@ -54,9 +54,3 @@ python3 -m http.server 8000
 
 Course material: Lethbridge & Laganière, *Object-Oriented Software Engineering: Practical Software Development using UML and Java*.
 Prepared by **Imran Hossen** (ID: IT24063), Dept. of ICT, Mawlana Bhashani Science & Technology University.
-
----
-
-### বাংলায় সংক্ষেপে
-
-এটি সফটওয়্যার মডেলিং ও UML নিয়ে একটি ইন্টারঅ্যাকটিভ স্টাটিক ওয়েবসাইট। কোনো ইনস্টলেশন লাগে না। GitHub-এ ফাইলগুলো আপলোড করে **Settings → Pages → Deploy from a branch → main / root** দিলেই সাইট লাইভ হয়ে যাবে।
